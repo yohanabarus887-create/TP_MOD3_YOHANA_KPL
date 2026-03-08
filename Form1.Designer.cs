@@ -58,9 +58,8 @@
             label2.AutoSize = true;
             label2.Location = new Point(302, 72);
             label2.Name = "label2";
-            label2.Size = new Size(95, 20);
+            label2.Size = new Size(0, 20);
             label2.TabIndex = 1;
-            label2.Text = "Label Output";
             label2.Click += label2_Click;
             // 
             // button1
@@ -224,5 +223,9 @@
         private Button buttonTambah;
         private Button button0;
         private Button buttonSamaDengan;
+
+        int angka1 = 0;
+        int angka2 = 0;
+        string operasi = " ";
     }
 }
